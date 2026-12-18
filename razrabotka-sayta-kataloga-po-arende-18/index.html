@@ -3,219 +3,279 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Разработка сайта-каталога по аренде спецтехники — Демо-прототип</title>
+  <title>СПЕЦПАРК — Аренда строительной и спецтехники (Демо-каталог)</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased selection:bg-emerald-500/30">
-  <!-- Preview Notice Bar -->
-  <div class="bg-slate-900 border-b border-slate-800 text-xs text-slate-300 py-2 px-4 text-center">
-    Интерактивный MVP-прототип собран под задачу <span class="text-white font-medium">«Разработка сайта-каталога по аренде спецтехники»</span> · Цвета, фото и тексты легко адаптируются
+<body class="bg-zinc-950 text-zinc-100 antialiased">
+  <div class="bg-amber-400 text-zinc-950 text-xs font-semibold py-2 px-4 text-center">
+    Живой прототип каталога спецтехники: рабочий фильтр по категориям и цене + калькулятор аренды + заявка в Telegram/почту
   </div>
 
-  <!-- Navbar -->
-  <header class="sticky top-0 z-40 backdrop-blur-md bg-slate-950/80 border-b border-slate-800/80">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-zinc-950/90 backdrop-blur border-b border-zinc-800">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="#" class="font-bold text-lg tracking-tight flex items-center gap-2">
-        <span class="w-3 h-3 rounded-full bg-gradient-to-r from-emerald-500 to-teal-600"></span>
-        <span>Digital Project</span>
+      <a href="#" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight">
+        <span class="w-8 h-8 rounded-lg bg-amber-400 text-zinc-950 flex items-center justify-center font-black">СП</span>
+        <span>СПЕЦПАРК</span>
       </a>
-      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
-        <a href="#features" class="hover:text-white transition">Преимущества</a>
-        <a href="#process" class="hover:text-white transition">Этапы</a>
-        <a href="#faq" class="hover:text-white transition">Вопросы</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-zinc-300">
+        <a href="#catalog" class="hover:text-amber-400 transition">Каталог (100+ ед.)</a>
+        <a href="#calc" class="hover:text-amber-400 transition">Калькулятор</a>
+        <a href="#terms" class="hover:text-amber-400 transition">Условия аренды</a>
+        <a href="#contacts" class="hover:text-amber-400 transition">Контакты</a>
       </nav>
-      <a href="#lead-form" class="px-4 py-2 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-90 transition shadow-lg">
-        Оставить заявку
+      <a href="#calc" class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-zinc-950 font-bold text-sm transition">
+        Рассчитать смену
       </a>
     </div>
   </header>
 
   <!-- Hero -->
-  <section class="relative overflow-hidden">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-14 sm:pt-24 sm:pb-20">
-      <div class="max-w-3xl">
-        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-slate-900 border border-slate-800 text-emerald-400 mb-6">
-          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-          Персональный прототип под вашу задачу
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-10">
+    <div class="grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7">
+        <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/30 mb-4">
+          Собственный автопарк · Подача от 2 часов · С НДС и без
         </span>
-        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
-          Разработка сайта-каталога по аренде спецтехники
+        <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight">
+          Аренда строительной и спецтехники с экипажем и ГСМ
         </h1>
-        <p class="mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-          Чистая адаптивная структура, высокая скорость загрузки, продуманная подача оффера и рабочая форма захвата заявок.
+        <p class="mt-4 text-zinc-400 text-base sm:text-lg max-w-2xl">
+          Более 100 единиц техники в наличии: экскаваторы, автокраны, погрузчики, самосвалы и манипуляторы. Удобный подбор по характеристикам и мгновенный расчёт стоимости.
         </p>
-        <div class="mt-8 flex flex-wrap gap-4">
-          <a href="#lead-form" class="px-6 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 transition shadow-xl">
-            Оставить заявку
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#catalog" class="px-6 py-3.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-zinc-950 font-bold text-sm transition">
+            Перейти в каталог
           </a>
-          <a href="#features" class="px-6 py-3.5 rounded-xl font-semibold text-slate-200 bg-slate-900 border border-slate-700 hover:border-slate-500 transition">
-            Смотреть структуру
+          <a href="#calc" class="px-6 py-3.5 rounded-xl bg-zinc-900 border border-zinc-700 hover:border-zinc-500 text-white font-semibold text-sm transition">
+            Калькулятор аренды
           </a>
         </div>
       </div>
-
-      <!-- KPI / Stats -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-14">
-        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5 text-center">
-              <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">100%</div>
-              <div class="text-xs sm:text-sm text-slate-400 mt-1">адаптив под мобильные</div>
-            </div>
-<div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5 text-center">
-              <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">&lt; 1 сек</div>
-              <div class="text-xs sm:text-sm text-slate-400 mt-1">быстрая загрузка</div>
-            </div>
-<div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5 text-center">
-              <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">SEO</div>
-              <div class="text-xs sm:text-sm text-slate-400 mt-1">чистая семантика и мета-теги</div>
-            </div>
-<div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-5 text-center">
-              <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">24/7</div>
-              <div class="text-xs sm:text-sm text-slate-400 mt-1">приём заявок с сайта</div>
-            </div>
+      <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5"><div class="text-2xl font-black text-amber-400">100+</div><div class="text-xs text-zinc-400 mt-1">единиц техники в каталоге</div></div>
+        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5"><div class="text-2xl font-black text-amber-400">CSV / XLS</div><div class="text-xs text-zinc-400 mt-1">массовое обновление цен за 1 клик</div></div>
+        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5"><div class="text-2xl font-black text-amber-400">24/7</div><div class="text-xs text-zinc-400 mt-1">работаем без выходных</div></div>
+        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5"><div class="text-2xl font-black text-amber-400">до -15%</div><div class="text-xs text-zinc-400 mt-1">скидка при аренде от 5 смен</div></div>
       </div>
     </div>
   </section>
 
-  
-  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
-    <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 sm:p-8">
-      <div class="text-xs uppercase tracking-wider text-emerald-400 font-semibold mb-2">Учтено из вашего ТЗ</div>
-      <h2 class="text-xl sm:text-2xl font-bold text-white mb-4">Разработка сайта-каталога по аренде спецтехники</h2>
-      <ul class="grid sm:grid-cols-2 gap-3"><li class="flex items-start gap-3 text-sm text-slate-300"><span class="mt-1 w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span><span>Основные требования:</span></li>
-<li class="flex items-start gap-3 text-sm text-slate-300"><span class="mt-1 w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span><span>Разработка на WordPress (или можете предложить что-то другое)</span></li>
-<li class="flex items-start gap-3 text-sm text-slate-300"><span class="mt-1 w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span><span>Современный адаптивный дизайн</span></li>
-<li class="flex items-start gap-3 text-sm text-slate-300"><span class="mt-1 w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span><span>Главная страница, каталог спецтехники (около 100 единиц), страницы техники с характеристиками и стоимостью аренды</span></li></ul>
-    </div>
-  </section>
-
-  <!-- Features -->
-  <section id="features" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
-    <div class="mb-10">
-      <h2 class="text-2xl sm:text-3xl font-bold text-white">Ключевые преимущества</h2>
-      <p class="text-slate-400 mt-2">Структура собрана так, чтобы закрыть главные возражения клиента с первого экрана.</p>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-      <div class="bg-slate-900/80 border border-slate-800 hover:border-slate-700 transition rounded-2xl p-6">
-              <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center font-bold text-white mb-4">01</div>
-              <h3 class="text-lg font-semibold text-white mb-2">Фокус на конверсию</h3>
-              <p class="text-slate-400 text-sm leading-relaxed">Чёткая структура экранов ведёт посетителя к целевому действию.</p>
-            </div>
-<div class="bg-slate-900/80 border border-slate-800 hover:border-slate-700 transition rounded-2xl p-6">
-              <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center font-bold text-white mb-4">02</div>
-              <h3 class="text-lg font-semibold text-white mb-2">Адаптивная вёрстка</h3>
-              <p class="text-slate-400 text-sm leading-relaxed">Корректно отображается на iPhone, Android, планшетах и десктопе.</p>
-            </div>
-<div class="bg-slate-900/80 border border-slate-800 hover:border-slate-700 transition rounded-2xl p-6">
-              <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center font-bold text-white mb-4">03</div>
-              <h3 class="text-lg font-semibold text-white mb-2">Интеграция заявок</h3>
-              <p class="text-slate-400 text-sm leading-relaxed">Мгновенная отправка лидов в Telegram, на почту или в вашу CRM.</p>
-            </div>
-<div class="bg-slate-900/80 border border-slate-800 hover:border-slate-700 transition rounded-2xl p-6">
-              <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center font-bold text-white mb-4">04</div>
-              <h3 class="text-lg font-semibold text-white mb-2">Готовность к рекламе</h3>
-              <p class="text-slate-400 text-sm leading-relaxed">Подготовлено под Яндекс Директ, метрику, цели и быструю индексацию.</p>
-            </div>
-    </div>
-  </section>
-
-  <!-- Process + Interactive Form -->
-  <section id="process" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
-    <div class="grid lg:grid-cols-2 gap-10 items-start">
+  <!-- Interactive Catalog -->
+  <section id="catalog" class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
       <div>
-        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">Как проходит работа</h2>
-        <p class="text-slate-400 mb-8">Прозрачный процесс без затянутых согласований.</p>
-        <div class="space-y-2"><div class="relative pl-12 pb-6 last:pb-0">
-              <div class="absolute left-0 top-0 w-8 h-8 rounded-full bg-emerald-500 text-slate-950 font-bold text-sm flex items-center justify-center">1</div>
-              <h4 class="font-semibold text-white">Согласование структуры</h4>
-              <p class="text-slate-400 text-sm mt-1">Утверждаем блоки, тексты и визуальные акценты по этой демке.</p>
-            </div>
-<div class="relative pl-12 pb-6 last:pb-0">
-              <div class="absolute left-0 top-0 w-8 h-8 rounded-full bg-emerald-500 text-slate-950 font-bold text-sm flex items-center justify-center">2</div>
-              <h4 class="font-semibold text-white">Наполнение контентом</h4>
-              <p class="text-slate-400 text-sm mt-1">Добавляем ваши реальные фото, кейсы, прайс и контакты.</p>
-            </div>
-<div class="relative pl-12 pb-6 last:pb-0">
-              <div class="absolute left-0 top-0 w-8 h-8 rounded-full bg-emerald-500 text-slate-950 font-bold text-sm flex items-center justify-center">3</div>
-              <h4 class="font-semibold text-white">Подключение интеграций</h4>
-              <p class="text-slate-400 text-sm mt-1">Настраиваем отправку форм в Telegram/CRM и счётчики аналитики.</p>
-            </div>
-<div class="relative pl-12 pb-6 last:pb-0">
-              <div class="absolute left-0 top-0 w-8 h-8 rounded-full bg-emerald-500 text-slate-950 font-bold text-sm flex items-center justify-center">4</div>
-              <h4 class="font-semibold text-white">Публикация</h4>
-              <p class="text-slate-400 text-sm mt-1">Переносим на ваш домен и проверяем работу на всех устройствах.</p>
-            </div></div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Каталог спецтехники</h2>
+        <p class="text-sm text-zinc-400 mt-1">Попробуйте отфильтровать по категории, цене смены или характеристикам</p>
+      </div>
+      <div id="foundCount" class="text-xs text-zinc-400">Показано: 6 позиций</div>
+    </div>
+
+    <!-- Filters Bar -->
+    <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 mb-6 space-y-4">
+      <div class="flex flex-wrap gap-2" id="catButtons">
+        <button data-cat="all" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-zinc-950">Вся техника</button>
+        <button data-cat="excavator" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-zinc-800 text-zinc-300 hover:text-white">Экскаваторы</button>
+        <button data-cat="crane" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-zinc-800 text-zinc-300 hover:text-white">Автокраны</button>
+        <button data-cat="loader" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-zinc-800 text-zinc-300 hover:text-white">Погрузчики</button>
+        <button data-cat="truck" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-zinc-800 text-zinc-300 hover:text-white">Самосвалы</button>
+        <button data-cat="manipulator" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-zinc-800 text-zinc-300 hover:text-white">Манипуляторы</button>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-4 items-center">
+        <div>
+          <label class="text-xs text-zinc-400 block mb-1">Поиск по модели или характеристике:</label>
+          <input id="searchInput" type="text" placeholder="Например: JCB, 25 т, гусеничный..." class="w-full px-3.5 py-2 rounded-xl bg-zinc-950 border border-zinc-700 text-sm text-white focus:outline-none focus:border-amber-400" />
+        </div>
+        <div>
+          <div class="flex justify-between text-xs text-zinc-400 mb-1">
+            <span>Цена смены (8 ч) до:</span>
+            <span id="priceLabel" class="text-amber-400 font-bold">35 000 ₽</span>
+          </div>
+          <input id="priceRange" type="range" min="12000" max="35000" step="1000" value="35000" class="w-full accent-amber-400" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Cards Grid -->
+    <div id="catalogGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </section>
+
+  <!-- Interactive Rental Calculator -->
+  <section id="calc" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-6 sm:p-8 grid lg:grid-cols-2 gap-8 items-start">
+      <div class="space-y-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Онлайн-калькулятор</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Рассчитайте стоимость аренды</h2>
+        <p class="text-sm text-zinc-400">При аренде от 5 смен автоматически применяется скидка 10%. Итоговый расчёт можно сразу отправить в заявку.</p>
+
+        <div>
+          <label class="block text-xs text-zinc-400 mb-1.5">Выберите технику</label>
+          <select id="calcMachine" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-700 text-sm text-white"></select>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs text-zinc-400 mb-1.5">Количество смен (по 8 ч)</label>
+            <input id="calcShifts" type="number" min="1" max="60" value="3" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-700 text-sm text-white" />
+          </div>
+          <div>
+            <label class="block text-xs text-zinc-400 mb-1.5">Подача за МКАД (км)</label>
+            <input id="calcKm" type="number" min="0" max="300" value="15" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-700 text-sm text-white" />
+          </div>
+        </div>
+        <div class="bg-zinc-950 border border-zinc-800 rounded-2xl p-5 flex flex-wrap justify-between items-center gap-3">
+          <div>
+            <div class="text-xs text-zinc-400">Предварительный итог:</div>
+            <div id="calcTotal" class="text-3xl font-black text-amber-400 mt-0.5">54 000 ₽</div>
+            <div id="calcNote" class="text-xs text-emerald-400 mt-1"></div>
+          </div>
+          <div class="text-xs text-zinc-500 text-right">Включено: оператор + топливо</div>
+        </div>
       </div>
 
-      <!-- Working Lead Form Stub -->
-      <div id="lead-form" class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl">
-        <h3 class="text-xl sm:text-2xl font-bold text-white">Оставьте заявку — свяжемся в течение 15 минут</h3>
-        <p class="text-sm text-slate-400 mt-1 mb-6">Форма работает в демо-режиме — после финализации подключим ваш Telegram / CRM.</p>
-        <form id="demoForm" class="space-y-4">
-          <div>
-            <label class="block text-xs font-medium text-slate-300 mb-1.5">Ваше имя</label>
-            <input type="text" name="name" required placeholder="Например, Алексей"
-              class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium text-slate-300 mb-1.5">Телефон или Telegram (@username)</label>
-            <input type="text" name="contact" required placeholder="+7 (999) 000-00-00 или @username"
-              class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium text-slate-300 mb-1.5">Комментарий / детали</label>
-            <textarea name="comment" rows="3" placeholder="Кратко опишите пожелания..."
-              class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-sky-400"></textarea>
-          </div>
-          <button type="submit" class="w-full py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 transition shadow-lg">
-            Отправить заявку
+      <!-- Lead Form -->
+      <div id="contacts" class="bg-zinc-950 border border-zinc-800 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-white mb-1">Отправить заявку на аренду</h3>
+        <p class="text-xs text-zinc-400 mb-5">В боевой версии на WordPress заявки мгновенно дублируются на вашу почту и в Telegram-бот.</p>
+        <form id="orderForm" class="space-y-3.5">
+          <input id="fMachine" type="text" placeholder="Интересующая техника" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-sm text-white" />
+          <input type="text" required placeholder="Ваше имя" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-sm text-white" />
+          <input type="tel" required placeholder="+7 (999) 000-00-00" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-sm text-white" />
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-zinc-950 font-bold text-sm transition">
+            Получить точный расчёт и подачу
           </button>
-          <div id="formToast" class="hidden p-4 rounded-xl bg-emerald-950/80 border border-emerald-700 text-emerald-200 text-sm"></div>
+          <div id="orderToast" class="hidden p-3.5 rounded-xl bg-emerald-950 border border-emerald-700 text-emerald-200 text-xs"></div>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 py-14">
-    <h2 class="text-2xl sm:text-3xl font-bold text-white text-center mb-8">Частые вопросы</h2>
-    <div class="space-y-3"><details class="group bg-slate-900/70 border border-slate-800 rounded-xl p-5">
-              <summary class="cursor-pointer font-medium text-white flex justify-between items-center list-none">
-                <span>Можно ли поменять цвета, шрифты и порядок блоков?</span>
-                <span class="text-slate-400 group-open:rotate-45 transition-transform text-xl leading-none">+</span>
-              </summary>
-              <p class="text-slate-400 text-sm mt-3 leading-relaxed">Да, это первый рабочий прототип — все элементы легко адаптируются под ваш бренд.</p>
-            </details>
-<details class="group bg-slate-900/70 border border-slate-800 rounded-xl p-5">
-              <summary class="cursor-pointer font-medium text-white flex justify-between items-center list-none">
-                <span>Куда будут приходить заявки с формы?</span>
-                <span class="text-slate-400 group-open:rotate-45 transition-transform text-xl leading-none">+</span>
-              </summary>
-              <p class="text-slate-400 text-sm mt-3 leading-relaxed">Подключим отправку напрямую в ваш Telegram-бот, email или CRM.</p>
-            </details>
-<details class="group bg-slate-900/70 border border-slate-800 rounded-xl p-5">
-              <summary class="cursor-pointer font-medium text-white flex justify-between items-center list-none">
-                <span>Как быстро можно довести до финала?</span>
-                <span class="text-slate-400 group-open:rotate-45 transition-transform text-xl leading-none">+</span>
-              </summary>
-              <p class="text-slate-400 text-sm mt-3 leading-relaxed">При наличии ваших текстов и фото финальная версия будет готова сегодня же.</p>
-            </details></div>
+  <!-- Terms + Admin/CSV info -->
+  <section id="terms" class="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
+    <div class="grid md:grid-cols-3 gap-4 text-sm">
+      <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
+        <div class="font-bold text-white mb-1.5">Условия аренды</div>
+        <p class="text-zinc-400 text-xs leading-relaxed">Минимальный заказ — 1 смена (7 ч работы + 1 ч подачи). Работаем по договору с юрлицами (НДС 20%) и физлицами.</p>
+      </div>
+      <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
+        <div class="font-bold text-white mb-1.5">Импорт 100+ позиций через CSV/Excel</div>
+        <p class="text-zinc-400 text-xs leading-relaxed">В админке настраивается массовая загрузка и обновление цен из вашей Excel-таблицы за 1 клик без программиста.</p>
+      </div>
+      <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
+        <div class="font-bold text-white mb-1.5">SEO и Яндекс Метрика</div>
+        <p class="text-zinc-400 text-xs leading-relaxed">ЧПУ-адреса для каждой единицы техники, шаблонная SEO-разметка, микроразметка Product/Offer и цели Метрики на все формы.</p>
+      </div>
+    </div>
   </section>
 
-  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
-    © 2026 Digital Project · Интерактивное превью прототипа
-  </footer>
-
   <script>
-    document.getElementById('demoForm').addEventListener('submit', function (e) {
-      e.preventDefault();
-      const fd = new FormData(e.target);
-      const name = fd.get('name') || 'клиент';
-      const contact = fd.get('contact') || '';
-      const toast = document.getElementById('formToast');
-      toast.textContent = `Готово! Заявка от ${name} (${contact}) успешно протестирована. В боевой версии она мгновенно улетит в ваш Telegram/CRM.`;
-      toast.classList.remove('hidden');
-      e.target.reset();
+    const ITEMS = [
+      { id: 1, cat: 'excavator', catName: 'Экскаватор-погрузчик', name: 'JCB 3CX Super', shift: 18000, hour: 2250, specs: ['Ковш 1.1 м³', 'Глубина копания 5.5 м', 'Гидромолот опционально'] },
+      { id: 2, cat: 'excavator', catName: 'Гусеничный экскаватор', name: 'CAT 320D', shift: 24000, hour: 3000, specs: ['Масса 21 т', 'Ковш 1.2 м³', 'Глубина 6.7 м'] },
+      { id: 3, cat: 'crane', catName: 'Автокран', name: 'Ивановец 25 тонн', shift: 22000, hour: 2750, specs: ['Грузоподъёмность 25 т', 'Стрела 21.7 м', 'Вездеход 6×6'] },
+      { id: 4, cat: 'loader', catName: 'Мини-погрузчик', name: 'Bobcat S530', shift: 13000, hour: 1650, specs: ['Грузоподъёмность 869 кг', 'Ковш / вилы / щётка', 'Компактный заезд'] },
+      { id: 5, cat: 'truck', catName: 'Самосвал', name: 'КАМАЗ 6520 (20 м³)', shift: 19000, hour: 2400, specs: ['Кузов 20 м³', 'Грузоподъёмность 25 т', 'Вывоз грунта / песок'] },
+      { id: 6, cat: 'manipulator', catName: 'Манипулятор', name: 'Hyundai HD120 (7 т)', shift: 17000, hour: 2150, specs: ['Борт 7 т / 6.2 м', 'Стрела 5 т / 12 м', 'Пропуск в центр'] },
+    ];
+
+    let activeCat = 'all';
+    const grid = document.getElementById('catalogGrid');
+    const searchInput = document.getElementById('searchInput');
+    const priceRange = document.getElementById('priceRange');
+    const priceLabel = document.getElementById('priceLabel');
+    const calcMachine = document.getElementById('calcMachine');
+
+    ITEMS.forEach(it => {
+      const opt = document.createElement('option');
+      opt.value = it.id;
+      opt.textContent = `${it.name} — ${it.shift.toLocaleString('ru-RU')} ₽ / смена`;
+      calcMachine.appendChild(opt);
     });
+
+    function renderCatalog() {
+      const q = searchInput.value.trim().toLowerCase();
+      const maxP = Number(priceRange.value);
+      priceLabel.textContent = maxP.toLocaleString('ru-RU') + ' ₽';
+
+      const list = ITEMS.filter(it => {
+        if (activeCat !== 'all' && it.cat !== activeCat) return false;
+        if (it.shift > maxP) return false;
+        if (q && !(it.name + ' ' + it.catName + ' ' + it.specs.join(' ')).toLowerCase().includes(q)) return false;
+        return true;
+      });
+      document.getElementById('foundCount').textContent = `Показано: ${list.length} из ${ITEMS.length}`;
+      grid.innerHTML = list.map(it => `
+        <div class="bg-zinc-900 border border-zinc-800 hover:border-amber-400/50 transition rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-center text-[11px] mb-2">
+              <span class="px-2 py-0.5 rounded bg-zinc-800 text-amber-300 font-semibold">${it.catName}</span>
+              <span class="text-emerald-400">● В наличии</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">${it.name}</h3>
+            <ul class="mt-3 space-y-1.5 text-xs text-zinc-400">
+              ${it.specs.map(s => `<li>• ${s}</li>`).join('')}
+            </ul>
+          </div>
+          <div class="mt-5 pt-4 border-t border-zinc-800 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-xl font-black text-white">${it.shift.toLocaleString('ru-RU')} ₽</div>
+              <div class="text-[11px] text-zinc-500">смена 8 ч · ${it.hour.toLocaleString('ru-RU')} ₽/ч</div>
+            </div>
+            <button onclick="selectMachine(${it.id})" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-zinc-950 font-bold text-xs transition">
+              Заказать
+            </button>
+          </div>
+        </div>
+      `).join('') || '<div class="col-span-full text-center text-zinc-500 py-8">По выбранным фильтрам техника не найдена</div>';
+    }
+
+    function recalc() {
+      const it = ITEMS.find(x => x.id === Number(calcMachine.value)) || ITEMS[0];
+      const shifts = Math.max(1, Number(document.getElementById('calcShifts').value) || 1);
+      const km = Math.max(0, Number(document.getElementById('calcKm').value) || 0);
+      let base = it.shift * shifts;
+      const discount = shifts >= 5 ? Math.round(base * 0.1) : 0;
+      const delivery = km * 120;
+      const total = base - discount + delivery;
+      document.getElementById('calcTotal').textContent = total.toLocaleString('ru-RU') + ' ₽';
+      document.getElementById('calcNote').textContent = discount
+        ? `Скидка 10% за объём: -${discount.toLocaleString('ru-RU')} ₽ · Доставка: ${delivery.toLocaleString('ru-RU')} ₽`
+        : `Доставка (${km} км): ${delivery.toLocaleString('ru-RU')} ₽`;
+      document.getElementById('fMachine').value = `${it.name} (${shifts} смен, итог ~${total.toLocaleString('ru-RU')} ₽)`;
+    }
+
+    function selectMachine(id) {
+      calcMachine.value = id;
+      recalc();
+      document.getElementById('calc').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('.cat-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.cat;
+        document.querySelectorAll('.cat-btn').forEach(b => {
+          b.className = b === btn
+            ? 'cat-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-zinc-950'
+            : 'cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-zinc-800 text-zinc-300 hover:text-white';
+        });
+        renderCatalog();
+      });
+    });
+
+    searchInput.addEventListener('input', renderCatalog);
+    priceRange.addEventListener('input', renderCatalog);
+    calcMachine.addEventListener('change', recalc);
+    document.getElementById('calcShifts').addEventListener('input', recalc);
+    document.getElementById('calcKm').addEventListener('input', recalc);
+
+    document.getElementById('orderForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const toast = document.getElementById('orderToast');
+      toast.textContent = 'Заявка протестирована! В боевой версии данные и расчёт из калькулятора сразу прилетят в ваш Telegram и на email.';
+      toast.classList.remove('hidden');
+    });
+
+    renderCatalog();
+    recalc();
   </script>
 </body>
 </html>
