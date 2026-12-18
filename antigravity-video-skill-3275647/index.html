@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Автомонтаж роликов на Antigravity / Claude Code + SKILL.md</title><script src="https://cdn.tailwindcss.com"></script></head>
+<body class="bg-slate-950 text-slate-100 p-6 sm:p-10 antialiased">
+<div class="max-w-4xl mx-auto space-y-6">
+  <span class="text-xs px-3 py-1 rounded-full bg-violet-950 text-violet-300 border border-violet-700">Antigravity / Claude Code + SKILL.md + FFmpeg / Remotion</span>
+  <h1 class="text-2xl sm:text-4xl font-bold">Конвейер видеомонтажа через AI-агента и skills.md</h1>
+  <p class="text-slate-400">Полностью воспроизводимый пайплайн: агент читает <code class="text-violet-300">SKILL.md</code>, транскрибирует видео (Faster-Whisper), вырезает паузы, режет таймкоды, накладывает динамические субтитры, B-roll и музыку через FFmpeg/Remotion.</p>
+  <div class="grid sm:grid-cols-3 gap-4">
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4"><div class="text-xl font-bold text-emerald-400">$0.05 – $0.25</div><div class="text-xs text-slate-400 mt-1">Расход токенов на 1 ролик (60–90 сек Shorts/Reels)</div></div>
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4"><div class="text-xl font-bold text-sky-400">2 – 4 мин</div><div class="text-xs text-slate-400 mt-1">Время сборки готового MP4 из исходника</div></div>
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4"><div class="text-xl font-bold text-violet-400">100% локально</div><div class="text-xs text-slate-400 mt-1">Whisper + FFmpeg + Python без дорогих SaaS</div></div>
+  </div>
+  <pre class="bg-slate-900 border border-slate-800 rounded-2xl p-5 text-xs text-emerald-300 overflow-x-auto">[Исходник MP4] -> [Whisper JSON с таймкодами слов]
+      |
+      v
+[SKILL.md инструкции для Antigravity / Claude Code]
+  1. Авто-удаление тишины и слов-паразитов (jump cuts)
+  2. Генерация ASS/SRT субтитров с подсветкой активного слова
+  3. Вставка зумов, B-roll и фоновой музыки (-18 dB)
+      |
+      v
+[FFmpeg / Remotion рендер] -> [Готовый ролик 1080x1920 / 1920x1080]</pre>
+</div></body></html>

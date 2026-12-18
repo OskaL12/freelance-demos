@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEO-аудит под Google — Пример структуры отчёта</title><script src="https://cdn.tailwindcss.com"></script></head>
+<body class="bg-slate-950 text-slate-100 p-6 sm:p-10 antialiased">
+<div class="max-w-5xl mx-auto space-y-6">
+  <div class="flex flex-wrap justify-between items-center gap-3 border-b border-slate-800 pb-5">
+    <div><span class="text-xs px-2.5 py-1 rounded-full bg-emerald-950 text-emerald-300 border border-emerald-700">Демо формата отчёта · Google SEO</span>
+      <h1 class="text-2xl sm:text-3xl font-bold mt-2">Комплексный ручной SEO-аудит сайта под Google</h1>
+      <p class="text-slate-400 text-sm mt-1">Техничка · Search Console · Индексация · Core Web Vitals · Конкретные правки по URL</p>
+    </div>
+  </div>
+  <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4"><div class="text-2xl font-bold text-rose-400">Критические</div><div class="text-xs text-slate-400 mt-1">Ошибки индексации, canonical, robots.txt, дубли</div></div>
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4"><div class="text-2xl font-bold text-amber-400">On-Page</div><div class="text-xs text-slate-400 mt-1">Title/H1/Description, E-E-A-T, перелинковка</div></div>
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4"><div class="text-2xl font-bold text-sky-400">CWV & Speed</div><div class="text-xs text-slate-400 mt-1">LCP / CLS / INP, мобильная адаптивность</div></div>
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4"><div class="text-2xl font-bold text-emerald-400">План правок</div><div class="text-xs text-slate-400 mt-1">Приоритеты P0/P1/P2 + ТЗ для разработчика</div></div>
+  </div>
+  <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 overflow-x-auto">
+    <h2 class="font-semibold mb-3">Пример таблицы находок (в боевом отчёте — ваши реальные URL и выгрузка GSC):</h2>
+    <table class="w-full text-sm text-left"><thead class="text-xs text-slate-400 border-b border-slate-800">
+      <tr><th class="py-2 pr-4">Приоритет</th><th class="py-2 pr-4">Блок</th><th class="py-2 pr-4">Проблема / Пример URL</th><th class="py-2">Конкретная правка</th></tr>
+    </thead><tbody class="divide-y divide-slate-800/70 text-slate-300">
+      <tr><td class="py-2.5 pr-4"><span class="px-2 py-0.5 rounded bg-rose-950 text-rose-300 text-xs">P0</span></td><td class="pr-4">Индексация</td><td class="pr-4">Параметрические URL попадают в индекс без canonical</td><td>Прописать self-canonical + закрыть служебные параметры</td></tr>
+      <tr><td class="py-2.5 pr-4"><span class="px-2 py-0.5 rounded bg-amber-950 text-amber-300 text-xs">P1</span></td><td class="pr-4">Search Console</td><td class="pr-4">Страницы «Обнаружена, не проиндексирована»</td><td>Усилить внутреннюю перелинковку и обновить sitemap.xml</td></tr>
+      <tr><td class="py-2.5 pr-4"><span class="px-2 py-0.5 rounded bg-sky-950 text-sky-300 text-xs">P1</span></td><td class="pr-4">Мета и структура</td><td class="pr-4">Пересечение Title/H1 на посадочных страницах</td><td>Переписать Title/H1 под интент Google + внедрить JSON-LD</td></tr>
+    </tbody></table>
+  </div>
+</div></body></html>
